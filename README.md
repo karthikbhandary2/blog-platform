@@ -1,4 +1,4 @@
-# Blog Platform - Production-Ready Implementation
+# Blog Platform
 
 A full-stack blog platform demonstrating production-grade patterns:
 - **Backend**: Go with Gin framework
